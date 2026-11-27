@@ -60,7 +60,6 @@ pytest --cov=src
 - **Couverture obtenue :** `donnees.py` 97 %, `modele.py` 82 %, total 66 %. Le total est plus bas parce que `interface.py` et `main.py` ne sont pas testés (l'énoncé demande des tests hors interface).
 
 ## Documentation consultée
-<!-- À VÉRIFIER : garder seulement les pages que vous avez réellement lues -->
 - pandas : [`pandas.read_csv`](https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html), [`pandas.cut`](https://pandas.pydata.org/docs/reference/api/pandas.cut.html), [`pandas.get_dummies`](https://pandas.pydata.org/docs/reference/api/pandas.get_dummies.html)
 - scikit-learn : [`DecisionTreeClassifier`](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html), [`DummyClassifier`](https://scikit-learn.org/stable/modules/generated/sklearn.dummy.DummyClassifier.html)
 - Streamlit : [`st.form`](https://docs.streamlit.io/develop/api-reference/execution-flow/st.form), [`st.pyplot`](https://docs.streamlit.io/develop/api-reference/charts/st.pyplot)
